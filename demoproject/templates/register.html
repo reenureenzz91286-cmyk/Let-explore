@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>register now</h1>
+    <form action="{% url 'register' %}" method="post">
+        <h1>register page</h1>
+        {% csrf_token %}
+        username:<input type="text" name="username"><br><br>
+        firstname:<input type="text"name="firstname"><br><br>
+        lastname:<input type="text"name="lastname"><br><br>
+        email:<input type="email"name="email"><br><br>
+        password:<input type="password"name="password"><br><br>
+        confirm password:<input type="password" name="cpassword"><br><br>
+        <input type="submit" name="" id="">
+
+    </form>
+{% for msg in  messages %}
+<h2>{{msg}}</h2>
+{% endfor %}
+</body>
+</html>
